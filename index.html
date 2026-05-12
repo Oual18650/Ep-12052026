@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<ul id="myList">
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ul>
+
+<button id="addButton">Add New Item</button>
+
+<script>
+function addListItem() {
+    const list = document.getElementById("myList");
+    const newItem = document.createElement("li");
+
+    newItem.textContent = "New Item";
+    list.appendChild(newItem);
+}
+
+document.getElementById("addButton").addEventListener("click", addListItem);
+</script>
+
+<script src="tasks.js"></script>
+
+</body>
+</html>
